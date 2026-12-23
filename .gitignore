@@ -1,0 +1,8 @@
+# Compiled binaries
+hh_sim
+hh_sim.exe
+*.o
+*.out
+
+# Generated CSV outputs
+*.csv
